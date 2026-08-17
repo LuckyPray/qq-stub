@@ -7,7 +7,7 @@ import android.content.res.Configuration;
 import android.os.Bundle;
 import android.view.KeyEvent;
 
-@SuppressLint("MissingSuperCall")
+@SuppressLint({"MissingSuperCall", "GestureBackNavigation"})
 public class AppActivity extends Activity {
 
     protected static int sResumeCount = 0;
